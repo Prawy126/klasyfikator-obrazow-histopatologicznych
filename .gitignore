@@ -1,0 +1,118 @@
+# ===== Pliki kompilacji / bytecode =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# ===== Środowiska wirtualne =====
+.venv/
+venv/
+env/
+ENV/
+.conda/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===== Dystrybucja / budowanie =====
+build/
+dist/
+develop-eggs/
+downloads/
+sdist/
+wheels/
+*.egg
+*.manifest
+MANIFEST
+
+# ===== Cache narzędzi / testy =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.cache/
+.coverage
+.coverage.*
+.coveragehtml/
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+.lcov
+
+# ===== Środowiska / konfiguracja lokalna =====
+.env
+.env.*
+!.env.example
+
+# ===== Jupyter / notebooki =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== Logi / dane lokalne =====
+*.log
+logs/
+*.sqlite3
+*.db
+db.sqlite3
+*.sqlite3-journal
+*.pid
+*.seed
+*.pid.lock
+
+# ===== System operacyjny =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$Recycle.Bin
+.directory
+*.lnk
+*.part
+
+# ===== Edytory / IDE =====
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*.tmp
+*~
+.spyderproject
+.spyproject
+.history/
+
+# ===== Narzędzia / środowisko =====
+.python-version
+.direnv/
+.dmypy.json
+.python_packages/
+
+# ===== Dokumentacja generowana =====
+docs/_build/
+site/
+
+# ===== Celery / Django (opcjonalnie) =====
+celerybeat-schedule
+celerybeat.pid
+local_settings.py
+media/
+staticfiles/
+
+# ===== Pliki tymczasowe =====
+*.orig
+*.rej
+tmp/
+temp/
+scratch/
